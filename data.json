@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T08:48-07:00",
+ "generatedAt": "2026-12-17T16:54-07:00",
  "asOf": "2026-12-17",
  "stages": [
   "Not Signed",
@@ -18,56 +18,6 @@
   "H": 1
  },
  "jobs": [
-  {
-   "job": "C-34",
-   "first_name": "Joel",
-   "project": "Project Viento",
-   "stage": "Signed",
-   "stage_index": 1,
-   "on_hold": false,
-   "flag": "R",
-   "reason": "set to start 12/19 with no deposit, Production Acceptance | 9 task(s) 2+ BD late: CompanyCam project complete (photos, video, sketch, measurements) (Joshua, 17 BD late); Permit / HOA status identified (Joshua, 17 BD late) +7 more | 15 open blocker(s) within 48h of 12/19: CompanyCam project complete (photos, video, sketch, measurements); Selections confirmed (window spec, glass, screen, paint color) +13 more",
-   "next_milestone": "Handoff Released: CompanyCam project complete (photos, video, sketch, measurements) (due 11/27)",
-   "owner": "Joshua",
-   "start": "12/19",
-   "pour": "",
-   "overdue_count": 9,
-   "overdue_owners": {
-    "Joshua": 3,
-    "PM Bot": 1,
-    "Tym": 4,
-    "Randall": 2
-   },
-   "overdue_top": [
-    {
-     "task": "CompanyCam project complete (photos, video, sketch, measurements)",
-     "owner": "Joshua",
-     "bd_late": 17
-    },
-    {
-     "task": "Permit / HOA status identified",
-     "owner": "Joshua",
-     "bd_late": 17
-    },
-    {
-     "task": "Signed contract filed to Drive",
-     "owner": "PM Bot",
-     "bd_late": 17
-    },
-    {
-     "task": "Selections confirmed (window spec, glass, screen, paint color)",
-     "owner": "Joshua",
-     "bd_late": 16
-    },
-    {
-     "task": "Deposit received (50% at signing; releases window order)",
-     "owner": "Tym",
-     "bd_late": 15
-    }
-   ],
-   "tasks_open": 42,
-   "tasks_done": 3
-  },
   {
    "job": "C-20",
    "first_name": "Barbara",
@@ -116,6 +66,56 @@
    ],
    "tasks_open": 19,
    "tasks_done": 29
+  },
+  {
+   "job": "C-34",
+   "first_name": "Joel",
+   "project": "Project Viento",
+   "stage": "Signed",
+   "stage_index": 1,
+   "on_hold": false,
+   "flag": "R",
+   "reason": "set to start 12/19 with no Production Acceptance | 8 task(s) 2+ BD late: CompanyCam project complete (photos, video, sketch, measurements) (Joshua, 17 BD late); Permit / HOA status identified (Joshua, 17 BD late) +6 more | 14 open blocker(s) within 48h of 12/19: CompanyCam project complete (photos, video, sketch, measurements); Selections confirmed (window spec, glass, screen, paint color) +12 more",
+   "next_milestone": "Handoff Released: CompanyCam project complete (photos, video, sketch, measurements) (due 11/27)",
+   "owner": "Joshua",
+   "start": "12/19",
+   "pour": "",
+   "overdue_count": 8,
+   "overdue_owners": {
+    "Joshua": 3,
+    "PM Bot": 1,
+    "Tym": 3,
+    "Randall": 2
+   },
+   "overdue_top": [
+    {
+     "task": "CompanyCam project complete (photos, video, sketch, measurements)",
+     "owner": "Joshua",
+     "bd_late": 17
+    },
+    {
+     "task": "Permit / HOA status identified",
+     "owner": "Joshua",
+     "bd_late": 17
+    },
+    {
+     "task": "Signed contract filed to Drive",
+     "owner": "PM Bot",
+     "bd_late": 17
+    },
+    {
+     "task": "Selections confirmed (window spec, glass, screen, paint color)",
+     "owner": "Joshua",
+     "bd_late": 16
+    },
+    {
+     "task": "Office readiness review",
+     "owner": "Tym",
+     "bd_late": 15
+    }
+   ],
+   "tasks_open": 41,
+   "tasks_done": 4
   },
   {
    "job": "C-32",
@@ -215,11 +215,11 @@
    "stage_index": 1,
    "on_hold": false,
    "flag": "R",
-   "reason": "set to start 12/18 with no Production Acceptance | 3 task(s) 1 BD late: CompanyCam project complete (photos, video, sketch, measurements) (Joshua); Permit / HOA status identified (Joshua) | 15 open blocker(s) within 48h of 12/18: CompanyCam project complete (photos, video, sketch, measurements); Selections confirmed (finish = broom; mesquite pile location; pad corners/location vs shade structure + restroom) +13 more",
+   "reason": "set to start 12/18 with no Production Acceptance | 3 task(s) 1 BD late: CompanyCam project complete (photos, video, sketch, measurements) (Joshua); Permit / HOA status identified (Joshua) | 20 open blocker(s) within 48h of 12/18: CompanyCam project complete (photos, video, sketch, measurements); Selections confirmed (finish = broom; mesquite pile location; pad corners/location vs shade structure + restroom) +18 more",
    "next_milestone": "Handoff Released: CompanyCam project complete (photos, video, sketch, measurements) (due 12/16)",
    "owner": "Joshua",
    "start": "12/18",
-   "pour": "",
+   "pour": "12/18",
    "overdue_count": 3,
    "overdue_owners": {
     "Joshua": 2,
@@ -242,8 +242,8 @@
      "bd_late": 1
     }
    ],
-   "tasks_open": 47,
-   "tasks_done": 9
+   "tasks_open": 43,
+   "tasks_done": 13
   },
   {
    "job": "C-31",
