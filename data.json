@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T08:52-07:00",
+ "generatedAt": "2026-12-18T16:52-07:00",
  "asOf": "2026-12-18",
  "stages": [
   "Not Signed",
@@ -75,10 +75,10 @@
    "stage_index": 1,
    "on_hold": false,
    "flag": "R",
-   "reason": "set to start 12/19 with no Production Acceptance | 8 task(s) 2+ BD late: CompanyCam project complete (photos, video, sketch, measurements) (Joshua, 18 BD late); Permit / HOA status identified (Joshua, 18 BD late) +6 more | 14 open blocker(s) within 48h of 12/19: CompanyCam project complete (photos, video, sketch, measurements); Selections confirmed (window spec, glass, screen, paint color) +12 more",
+   "reason": "8 task(s) 2+ BD late: CompanyCam project complete (photos, video, sketch, measurements) (Joshua, 18 BD late); Permit / HOA status identified (Joshua, 18 BD late) +6 more",
    "next_milestone": "Handoff Released: CompanyCam project complete (photos, video, sketch, measurements) (due 11/27)",
    "owner": "Joshua",
-   "start": "12/19",
+   "start": "",
    "pour": "",
    "overdue_count": 8,
    "overdue_owners": {
