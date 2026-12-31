@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T16:32-07:00",
+ "generatedAt": "2026-12-31T16:53-07:00",
  "asOf": "2026-12-31",
  "stages": [
   "Not Signed",
@@ -197,7 +197,7 @@
      "bd_late": 3
     },
     {
-     "task": "Selections confirmed (unpainted R1; stucco both sides and [name])",
+     "task": "Selections confirmed (unpainted R1; stucco both sides and top)",
      "owner": "Joshua",
      "bd_late": 2
     },
