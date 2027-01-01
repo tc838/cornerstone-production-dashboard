@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T08:46-07:00",
+ "generatedAt": "2027-01-01T16:48-07:00",
  "asOf": "2027-01-01",
  "stages": [
   "Not Signed",
@@ -75,10 +75,10 @@
    "stage_index": 1,
    "on_hold": false,
    "flag": "R",
-   "reason": "set to start 1/2 with no Production Acceptance | 8 task(s) 2+ BD late: CompanyCam project complete (photos, video, sketch, measurements) (Joshua, 94 BD late); Selections confirmed (finish, color, stamp, product) (Joshua, 93 BD late) +6 more | 6 open blocker(s) within 48h of 1/2: CompanyCam project complete (photos, video, sketch, measurements); Selections confirmed (finish, color, stamp, product) +4 more",
+   "reason": "8 task(s) 2+ BD late: CompanyCam project complete (photos, video, sketch, measurements) (Joshua, 94 BD late); Selections confirmed (finish, color, stamp, product) (Joshua, 93 BD late) +6 more",
    "next_milestone": "Handoff Released: CompanyCam project complete (photos, video, sketch, measurements) (due 9/14)",
    "owner": "Joshua",
-   "start": "1/2",
+   "start": "",
    "pour": "11/14",
    "overdue_count": 8,
    "overdue_owners": {
